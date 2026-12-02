@@ -7,3 +7,4 @@ daten <- read_csv("assets/betriebsdaten.csv") |>
             "ausserhalb", "in_Toleranz")))
 
 tab <- table(daten$maschine, daten$iok)
+tab
